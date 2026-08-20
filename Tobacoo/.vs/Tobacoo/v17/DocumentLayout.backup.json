@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\services\\healthanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:services\\healthanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\controllers\\predictioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:controllers\\predictioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\controllers\\tobaccoconsumerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:controllers\\tobaccoconsumerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|c:\\core-projects\\aibased\\tobacoo\\repository\\itobaccoconsumerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA703382-6B42-48F6-8675-5B53B2CABB9D}|Tobacoo.csproj|solutionrelative:repository\\itobaccoconsumerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAACcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:11:07.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T18:26:20.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HealthAnalysisService.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Services\\HealthAnalysisService.cs",
+              "RelativeDocumentMoniker": "Services\\HealthAnalysisService.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Services\\HealthAnalysisService.cs",
+              "RelativeToolTip": "Services\\HealthAnalysisService.cs",
+              "ViewState": "AQIAAKUAAAAAAAAAAAAgwLMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T05:36:48.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T05:36:27.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T05:36:25.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PredictionController.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\PredictionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PredictionController.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\PredictionController.cs",
+              "RelativeToolTip": "Controllers\\PredictionController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T05:36:07.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T07:38:18.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITobaccoConsumerRepository.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Repository\\ITobaccoConsumerRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ITobaccoConsumerRepository.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Repository\\ITobaccoConsumerRepository.cs",
+              "RelativeToolTip": "Repository\\ITobaccoConsumerRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:24:35.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TobaccoConsumersController.cs",
+              "DocumentMoniker": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\TobaccoConsumersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TobaccoConsumersController.cs",
+              "ToolTip": "C:\\CORE-PROJECTS\\AIBased\\Tobacoo\\Controllers\\TobaccoConsumersController.cs",
+              "RelativeToolTip": "Controllers\\TobaccoConsumersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:44:41.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

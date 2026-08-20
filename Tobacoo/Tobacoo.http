@@ -1,0 +1,6 @@
+@Tobacoo_HostAddress = http://localhost:5100
+
+GET {{Tobacoo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
